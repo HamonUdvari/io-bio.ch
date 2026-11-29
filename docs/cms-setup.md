@@ -19,7 +19,7 @@ GitHub doesn't yet support the backend-free (PKCE) OAuth flow, so **one-click "L
 with GitHub" would need a small auth backend** (deliberately avoided here). Instead:
 
 - On the CMS login screen editors click **"Sign in with Token"** and paste a GitHub
-  **fine-grained personal access token** scoped to `HamonUdvari/io-bio`
+  **fine-grained personal access token** scoped to `HamonUdvari/io-bio.ch`
   (Contents: read/write). GitHub gives a pre-filled generation link. No extra hosting.
 - When GitHub ships client-side PKCE, this becomes one-click with still no backend —
   no config change needed.

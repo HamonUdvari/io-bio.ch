@@ -17,7 +17,7 @@
 
 backend:
   name: github
-  repo: HamonUdvari/io-bio
+  repo: HamonUdvari/io-bio.ch
   branch: main
   auth_methods: [token]
 
