@@ -19,6 +19,8 @@ sections:
 
       [Author Instructions (PDF, version April 2025)](/io-bio-author-instructions-2025.pdf)
 
+      [IO BIO Short Author Instructions (PDF)](/IO%20BIO%20Short%20Author%20Instructions.pdf)
+
       ## Databases
 
       - [Database 1: Secretaries-General and their Organizations (PDF)](/io-bio-database-executive-heads.pdf)
